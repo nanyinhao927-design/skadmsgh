@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>데트리스</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-container">
+    <section class="playfield">
+      <header class="hud">
+        <h1>데트리스</h1>
+        <div class="stats">
+          <div class="stat">
+            <span class="label">점수</span>
+            <span id="score" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">줄</span>
+            <span id="lines" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">레벨</span>
+            <span id="level" class="value">1</span>
+          </div>
+        </div>
+      </header>
+      <canvas id="board" width="300" height="600" aria-label="게임판" role="img"></canvas>
+      <footer class="controls">
+        <button id="start">새 게임</button>
+        <button id="pause" disabled>일시정지</button>
+      </footer>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+    </section>
+    <aside class="side-panel">
+      <section>
+        <h2>다음 블록</h2>
+        <canvas id="preview" width="120" height="120" aria-label="다음 블록"></canvas>
+      </section>
+      <section class="instructions">
+        <h2>조작법</h2>
+        <ul>
+          <li>← / → : 좌우 이동</li>
+          <li>↓ : 빠르게 내리기</li>
+          <li>↑ 또는 X : 시계방향 회전</li>
+          <li>Z : 반시계 회전</li>
+          <li>Space : 하드 드롭</li>
+          <li>P : 일시정지/재개</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
